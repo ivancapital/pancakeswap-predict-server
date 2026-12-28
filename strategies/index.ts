@@ -20,8 +20,8 @@ const TIMER_INTERVAL_MILISECONDS = 1000; // 1 second
 const PRICE_OUTDATE_SECONDS: number = 60;
 
 export enum STRATEGIES {
-  STRONG_TREND_TRADE = 'JaRyok No.1',
-  COMPLEX_TRADE = 'JaRyok No.2',
+  STRONG_TREND_TRADE = 'Strong Trend Trade',
+  COMPLEX_TRADE = 'Complex Trade',
   MONITOR_FOR_LOG = 'Monitor For Log',
 }
 

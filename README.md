@@ -1,6 +1,12 @@
 # PancakeSwap Prediction Server
 
-A TypeScript and Express server for monitoring Binance Smart Chain, supplying market data, and interacting with the PancakeSwap Prediction contract (`PancakePredictionV2`) on BNB Chain.
+A Windows app for PancakeSwap Prediction, where each round asks whether the BNB price will go up or down. Watch rounds live, place bets, and test a strategy on past rounds before you use it.
+
+The app brings live market signals, round status, wallet data, and betting controls together in one workspace. It shows BNB price updates and on-chain round activity as each five-minute round progresses, so you can monitor the bull and bear pools, position changes, deadlines, payouts, and results before and after a bet.
+
+For strategy testing, the app uses historical round data and configurable rules to simulate entries and compare outcomes without submitting a blockchain transaction. The same settings can be used for automated or assisted trading, but live bets always carry market and smart-contract risk. Use the backtest and monitoring features first, keep any live position small, and verify wallet and network settings before enabling real transactions.
+
+This project also provides a TypeScript and Express server for monitoring Binance Smart Chain, supplying market data, and interacting with the PancakeSwap Prediction contract (`PancakePredictionV2`) on BNB Chain.
 
 The project provides:
 
@@ -194,8 +200,6 @@ Odds-bet payload fields:
 
 Built-in strategy IDs:
 
-- `JaRyok No.1` — strong-trend trading
-- `JaRyok No.2` — complex trading
 - `Monitor For Log` — monitoring-only strategy
 
 ## Socket.IO Events
